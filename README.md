@@ -96,15 +96,15 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=tokyonight&border_color=6E7681&border_radius=10" alt="github stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=tokyonight&border_color=484F58&border_radius=10" alt="github stats" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=tokyonight&border_color=6E7681&border_radius=10" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=tokyonight&border_color=484F58&border_radius=10" alt="top languages" />
 </p>
 
 <!-- Here is the code for the contribution streak card -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=tokyonight&border=6E7681&border_radius=10" alt="github streak" />
+  <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=tokyonight&border=484F58&border_radius=10" alt="github streak" />
 </p>
 
 <!-- Here is the code for the footer wave (closes the profile) -->
