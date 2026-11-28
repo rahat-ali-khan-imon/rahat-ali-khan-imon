@@ -91,46 +91,19 @@
   <a href="https://render.com/" target="_blank" rel="noreferrer" title="Render"><img src="https://cdn.simpleicons.org/render/888888" alt="Render" title="Render" width="48" height="48" /></a>
 </p>
 
-<!-- Here is the code for the AI, ML and Data Science logos (hover over any icon to see its name, click to open its website) -->
-
-**AI, ML and Data Science**
-
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer" title="Python"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" /></a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer" title="NumPy"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="48" height="48" /></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer" title="Pandas"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="48" height="48" /></a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer" title="Matplotlib"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="48" height="48" /></a>
-  <a href="https://jupyter.org/" target="_blank" rel="noreferrer" title="Jupyter"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="48" height="48" /></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer" title="Scikit-learn"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" title="Scikit-learn" width="48" height="48" /></a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer" title="PyTorch"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="48" height="48" /></a>
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer" title="TensorFlow"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="48" height="48" /></a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer" title="OpenCV"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="48" height="48" /></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" title="FastAPI" width="48" height="48" /></a>
-  <a href="https://docs.claude.com/" target="_blank" rel="noreferrer" title="Claude API"><img src="https://cdn.simpleicons.org/anthropic/888888" alt="Claude API" title="Claude API" width="48" height="48" /></a>
-  <a href="https://www.langchain.com/" target="_blank" rel="noreferrer" title="LangChain"><img src="https://cdn.simpleicons.org/langchain/2DD4BF" alt="LangChain" title="LangChain" width="48" height="48" /></a>
-  <a href="https://huggingface.co/" target="_blank" rel="noreferrer" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" title="Hugging Face" width="48" height="48" /></a>
-  <a href="https://ollama.com/" target="_blank" rel="noreferrer" title="Ollama"><img src="https://cdn.simpleicons.org/ollama/888888" alt="Ollama" title="Ollama" width="48" height="48" /></a>
-</p>
-
 <!-- Here is the code for the GitHub stats cards (stats on the left, top languages on the right) -->
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=tokyonight&hide_border=true" alt="github stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=tokyonight&border_color=6E7681&border_radius=10" alt="github stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=tokyonight&border_color=6E7681&border_radius=10" alt="top languages" />
 </p>
 
 <!-- Here is the code for the contribution streak card -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=tokyonight&hide_border=true" alt="github streak" />
-</p>
-
-<!-- Here is the code for the contribution graph (activity over time) -->
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahat-ali-khan-imon&theme=tokyo-night&hide_border=true" alt="activity graph" />
+  <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=tokyonight&border=6E7681&border_radius=10" alt="github streak" />
 </p>
 
 <!-- Here is the code for the footer wave (closes the profile) -->
