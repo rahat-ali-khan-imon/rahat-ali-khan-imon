@@ -91,20 +91,32 @@
   <a href="https://render.com/" target="_blank" rel="noreferrer" title="Render"><img src="https://cdn.simpleicons.org/render/888888" alt="Render" title="Render" width="48" height="48" /></a>&nbsp;&nbsp;
 </p>
 
-<!-- Here is the code for the GitHub stats cards (stats on the left, top languages on the right) -->
+<!-- Here is the code for the GitHub stats cards (stats on the left, top languages on the right); the card background follows GitHub's own light or dark mode color -->
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=tokyonight&border_color=484F58&border_radius=10" alt="github stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=github_dark&title_color=539bf5&text_color=8b949e&icon_color=539bf5&border_color=484F58&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10" alt="github stats" />
+  </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=tokyonight&border_color=484F58&border_radius=10" alt="top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=github_dark&title_color=539bf5&text_color=8b949e&icon_color=539bf5&border_color=484F58&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahat-ali-khan-imon&layout=compact&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10" alt="top languages" />
+  </picture>
 </p>
 
-<!-- Here is the code for the contribution streak card -->
+<!-- Here is the code for the contribution streak card (also follows GitHub's light or dark mode color) -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=tokyonight&border=484F58&border_radius=10" alt="github streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=github-dark&ring=539bf5&fire=539bf5&currStreakNum=adbac7&sideNums=adbac7&currStreakLabel=539bf5&sideLabels=768390&dates=768390&stroke=484F58&border=484F58&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10">
+    <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10" alt="github streak" />
+  </picture>
 </p>
 
 <!-- Here is the code for the footer wave (closes the profile) -->
