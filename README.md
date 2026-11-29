@@ -113,9 +113,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=github-dark&ring=539bf5&fire=539bf5&currStreakNum=adbac7&sideNums=adbac7&currStreakLabel=539bf5&sideLabels=768390&dates=768390&stroke=484F58&border=484F58&border_radius=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10">
-    <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=57606a&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10" alt="github streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=github-dark&ring=539bf5&fire=539bf5&currStreakNum=adbac7&sideNums=adbac7&currStreakLabel=539bf5&sideLabels=539bf5&dates=768390&stroke=484F58&border=484F58&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=2f80ed&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10">
+    <img src="https://streak-stats.demolab.com/?user=rahat-ali-khan-imon&theme=default&background=ffffff&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=2f80ed&dates=57606a&stroke=d0d7de&border=484F58&border_radius=10" alt="github streak" />
   </picture>
 </p>
 
