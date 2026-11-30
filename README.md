@@ -97,9 +97,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=github_dark&title_color=539bf5&text_color=8b949e&icon_color=539bf5&border_color=484F58&border_radius=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10" alt="github stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&text_bold=false&theme=github_dark&title_color=539bf5&text_color=8b949e&icon_color=539bf5&border_color=484F58&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&text_bold=false&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahat-ali-khan-imon&show_icons=true&text_bold=false&theme=default&bg_color=ffffff&border_color=484F58&border_radius=10" alt="github stats" />
   </picture>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <picture>
