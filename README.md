@@ -34,7 +34,7 @@
 
 <!-- Here is the code for the tech stack, grouped by category (hover over any icon to see its name, click to open its website) -->
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack 
 
 **Languages**
 
