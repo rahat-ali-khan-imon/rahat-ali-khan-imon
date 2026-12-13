@@ -1,4 +1,4 @@
-<!-- Here is the code for the static banner at the very top (wave header with name and title) -->
+<!-- Here is the code for the static banner at the very top (wave header with name and title) --> 
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Md.%20Rahat%20Ali%20Khan%20Imon&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=AI-First%20Full%20Stack%20Software%20Engineer&descAlignY=58&descSize=18" alt="header banner" /> 
